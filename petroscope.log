@@ -1,0 +1,11 @@
+2026-07-04 22:01:14.371 | INFO     | petroscope.utils.lazy_imports:_load_module:19 - Loading module: torch
+2026-07-04 22:01:14.445 | INFO     | petroscope.utils.lazy_imports:_load_module:19 - Loading module: torch.nn
+2026-07-04 22:01:17.027 | INFO     | petroscope.utils.lazy_imports:_load_module:19 - Loading module: torchvision.models
+2026-07-04 22:03:44.969 | INFO     | petroscope.utils.lazy_imports:_load_module:19 - Loading module: torch.nn.functional
+2026-07-04 22:57:56.593 | INFO     | petroscope.utils.lazy_imports:_load_module:19 - Loading module: torch
+2026-07-04 22:57:56.722 | INFO     | petroscope.utils.lazy_imports:_load_module:19 - Loading module: torch.nn
+2026-07-04 22:58:00.320 | INFO     | petroscope.utils.lazy_imports:_load_module:19 - Loading module: torchvision.models
+2026-07-04 22:58:44.014 | INFO     | petroscope.utils.lazy_imports:_load_module:19 - Loading module: torch.nn.functional
+2026-07-04 23:26:03.726 | INFO     | petroscope.utils.lazy_imports:_load_module:19 - Loading module: torch
+2026-07-04 23:26:03.862 | INFO     | petroscope.utils.lazy_imports:_load_module:19 - Loading module: torch.nn
+2026-07-04 23:26:07.720 | INFO     | petroscope.utils.lazy_imports:_load_module:19 - Loading module: torchvision.models

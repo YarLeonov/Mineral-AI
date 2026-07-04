@@ -1,0 +1,27 @@
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python>=4.8.0
+Pillow>=9.0.0
+scikit-image>=0.21.0
+albumentations>=1.3.0
+streamlit>=1.28.0
+gradio>=4.0.0
+reportlab>=4.0.0
+pandas>=2.0.0
+tqdm>=4.65.0
+scikit-learn>=1.3.0
+numpy>=1.24.0
+hydra-core
+matplotlib
+
+# torchaudio --index-url https://download.pytorch.org/whl/cu118
+
+
+# === Petroscope (локальный путь) ===
+# pip install -e ./petroscope-main
+
+# === HATs (локальный путь) ===
+# pip install -e ./HATs-main/EfficientSAM_token_dynamichead_logits
+
+# === segmentation-loss (локальный путь) ===
+# pip install -e ./segmentation-loss-master/python
